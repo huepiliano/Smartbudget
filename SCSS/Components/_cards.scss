@@ -1,0 +1,32 @@
+.card-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background-color: $light-color;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.card-title {
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  font-size: 0.95rem;
+}
+
+@media (min-width: 768px) {
+  .card-group {
+    flex-direction: row;
+  }
+
+  .card {
+    flex: 1;
+  }
+}
+

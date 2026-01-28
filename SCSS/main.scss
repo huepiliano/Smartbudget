@@ -1,0 +1,23 @@
+/* ======================================================
+   SmartBudget - SASS Main
+   Metodología: OOCSS
+   Estructura: 7-1
+   ====================================================== */
+
+@import "abstracts/variables";
+@import "abstracts/mixins";
+
+@import "vendors/bootstrap";
+
+@import "base/reset";
+@import "base/base";
+
+@import "layout/container";
+@import "layout/header";
+@import "layout/footer";
+
+@import "components/buttons";
+@import "components/cards";
+
+@import "pages/home";
+@import "themes/default";
