@@ -1,9 +1,8 @@
 .header {
   background-color: $primary-color;
-  min-height: 100vh;
   display: flex;
   align-items: center;
-  border: 5px solid red;
+  padding: 1.5rem 0;
 }
 
 .nav {
@@ -22,13 +21,17 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-left: 0;
+  justify-content: center;
+  width: 100%;
+  padding: 0;
+  margin: 0;
 }
 
 .nav-link {
   color: #fff;
   font-weight: 500;
   margin: 0.5rem 0;
+  text-align: center;
 
   &:hover {
     text-decoration: underline;
@@ -51,6 +54,7 @@
   .nav-list {
     flex-direction: row;
     margin-left: auto;
+    width: auto;
   }
 
   .nav-link {
